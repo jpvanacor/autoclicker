@@ -1,0 +1,24 @@
+--------- beginning of main
+I/Autoclicker( 2866): start app=io.github.jpvanacor.autoclicker targets=2
+I/Autoclicker( 2866): hook start done
+I/Autoclicker( 2866): tap i=0 x=360.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=1 x=360.0 y=1200.0 held=40 t=72324
+I/Autoclicker( 2866): tap i=1 x=720.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=2 x=720.0 y=1200.0 held=40 t=72513
+I/Autoclicker( 2866): tap i=0 x=360.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=3 x=360.0 y=1200.0 held=40 t=72655
+I/Autoclicker( 2866): tap i=1 x=720.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=4 x=720.0 y=1200.0 held=40 t=72797
+I/Autoclicker( 2866): tap i=0 x=360.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=5 x=360.0 y=1200.0 held=40 t=72977
+I/Autoclicker( 2866): tap i=1 x=720.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=6 x=720.0 y=1200.0 held=40 t=73131
+I/Autoclicker( 2866): tap i=0 x=360.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=7 x=360.0 y=1200.0 held=40 t=73299
+I/Autoclicker( 2866): tap i=1 x=720.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=8 x=720.0 y=1200.0 held=40 t=73443
+I/Autoclicker( 2866): tap i=0 x=360.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=9 x=360.0 y=1200.0 held=40 t=73621
+I/Autoclicker( 2866): tap i=1 x=720.0 y=1200.0 press=40
+I/TestPad ( 2866): touch n=10 x=720.0 y=1200.0 held=40 t=73787
+I/Autoclicker( 2866): stop reason=Done: 5 rounds taps=10

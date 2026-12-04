@@ -1,0 +1,1 @@
+10 touches; farthest 0.0 px from its target; felt vs sent 0.0 px; stopped: Done: 5 rounds

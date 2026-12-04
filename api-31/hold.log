@@ -1,0 +1,8 @@
+--------- beginning of main
+I/Autoclicker( 3077): start app=io.github.jpvanacor.autoclicker targets=1
+I/Autoclicker( 3077): hook start done
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=1500
+I/TestPad ( 3077): touch n=1 x=540.0 y=1200.0 held=1500 t=88766
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=1500
+I/TestPad ( 3077): touch n=2 x=540.0 y=1200.0 held=1500 t=90585
+I/Autoclicker( 3077): stop reason=Done: 2 rounds taps=2

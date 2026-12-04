@@ -1,0 +1,1 @@
+1 touches; farthest 0.0 px from its target; held 1000 to 1000 ms; stopped: Done: 1 round

@@ -1,0 +1,6 @@
+--------- beginning of main
+I/Autoclicker( 2866): start app=io.github.jpvanacor.autoclicker targets=1
+I/Autoclicker( 2866): hook start done
+I/Autoclicker( 2866): tap i=0 x=540.0 y=1200.0 press=1000
+I/TestPad ( 2866): touch n=1 x=540.0 y=1200.0 held=1000 t=137528
+I/Autoclicker( 2866): stop reason=Done: 1 round taps=1

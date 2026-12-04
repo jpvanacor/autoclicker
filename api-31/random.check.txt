@@ -1,0 +1,1 @@
+30 touches; farthest 16.0 px from its target; held 40 to 60 ms; 30 different points; felt vs sent 0.7 px; stopped: Done: 30 rounds

@@ -1,0 +1,21 @@
+--------- beginning of main
+I/Autoclicker( 3077): start app=io.github.jpvanacor.autoclicker targets=1
+I/Autoclicker( 3077): hook start done
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=1 x=540.0 y=1200.0 held=40 t=114626
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=2 x=540.0 y=1200.0 held=40 t=114883
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=3 x=540.0 y=1200.0 held=40 t=115133
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=4 x=540.0 y=1200.0 held=40 t=115376
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=5 x=540.0 y=1200.0 held=40 t=115633
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=6 x=540.0 y=1200.0 held=40 t=115883
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=7 x=540.0 y=1200.0 held=40 t=116133
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=8 x=540.0 y=1200.0 held=40 t=116383
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/Autoclicker( 3077): stop reason=Stopped: the screen turned off taps=9

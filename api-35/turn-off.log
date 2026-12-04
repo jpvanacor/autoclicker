@@ -1,0 +1,14 @@
+--------- beginning of main
+I/Autoclicker( 2866): panel off
+I/Autoclicker( 2866): where name=play x=87 y=434
+I/Autoclicker( 2866): where name=add x=87 y=566
+I/Autoclicker( 2866): where name=remove x=87 y=698
+I/Autoclicker( 2866): where name=settings x=87 y=830
+I/Autoclicker( 2866): where name=power x=87 y=962
+I/Autoclicker( 2866): where name=panel-close x=891 y=1031
+I/Autoclicker( 2866): where name=panel-cancel x=333 y=1355
+I/Autoclicker( 2866): where name=panel-off x=745 y=1355
+I/Autoclicker( 2866): where name=target0 x=540 y=1200
+I/Autoclicker( 2866): hook where done
+I/Autoclicker( 2866): turning off
+I/Autoclicker( 2866): off

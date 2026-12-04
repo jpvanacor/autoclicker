@@ -1,0 +1,20 @@
+Android 12 (API 31), screen 1080x2400, density 420
+PASS  the service turns on and the bar appears
+PASS  one-target: 20 touches; farthest 0.0 px from its target; held 40 to 40 ms; felt vs sent 0.0 px; stopped: Done: 20 rounds
+PASS  two-in-order: 10 touches; farthest 0.0 px from its target; felt vs sent 0.0 px; stopped: Done: 5 rounds
+PASS  hold: 2 touches; farthest 0.0 px from its target; held 1500 to 1500 ms; stopped: Done: 2 rounds
+PASS  random: 30 touches; farthest 16.0 px from its target; held 40 to 60 ms; 30 different points; felt vs sent 0.7 px; stopped: Done: 30 rounds
+PASS  own-wait: 6 touches; farthest 0.0 px from its target; wait after target 1: 1001 to 1011 ms; wait after target 2: 109 to 119 ms; stopped: Done: 3 rounds
+PASS  switching apps stops it
+PASS  the screen turning off stops it
+PASS  the screen turning round stops it
+PASS  a touch on the green button starts it
+PASS  a touch on the red button stops it while it taps fast
+PASS  it does not start with a target under the bar
+PASS  + adds a target
+PASS  - removes the last target
+PASS  dragging moves a target (from 540,1200 to 690,1399)
+PASS  card-hold: 1 touches; farthest 0.0 px from its target; held 1000 to 1000 ms; stopped: Done: 1 round
+PASS  Turn off switches Accessibility off (enabled services now: null)
+
+0 failed

@@ -1,0 +1,316 @@
+--------- beginning of main
+12-04 19:57:18.562  2866  2866 I Autoclicker: panel off
+--------- beginning of system
+12-04 19:57:18.562   556   574 D CoreBackPreview: Window{bb0d1ed u0 io.github.jpvanacor.autoclicker}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5eba070, mPriority=0, mIsAnimationCallback=false}
+--------- beginning of kernel
+12-04 19:57:18.720     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5279 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:18.714  5287  5287 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-04 19:57:18.714  5287  5287 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-04 19:57:18.725   149   149 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-04 19:57:18.725  5287  5288 I Gralloc4: mapper 4.x is not supported
+12-04 19:57:18.834     0     0 I servicemanager: Caller(pid=5287,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-04 19:57:18.853   556  1415 I ActivityManager: Broadcasting: Intent { act=io.github.jpvanacor.autoclicker.TEST flg=0x400000 cmp=io.github.jpvanacor.autoclicker/.TestHook (has extras) }
+12-04 19:57:18.853   556  1415 I ActivityManager: Enqueued broadcast Intent { act=io.github.jpvanacor.autoclicker.TEST flg=0x400000 cmp=io.github.jpvanacor.autoclicker/.TestHook (has extras) }: 0
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=play x=87 y=434
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=add x=87 y=566
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=remove x=87 y=698
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=settings x=87 y=830
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=power x=87 y=962
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=panel-close x=891 y=1031
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=panel-cancel x=333 y=1355
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=panel-off x=745 y=1355
+12-04 19:57:18.854  2866  2866 I Autoclicker: where name=target0 x=540 y=1200
+12-04 19:57:18.854  2866  2866 I Autoclicker: hook where done
+12-04 19:57:18.854   556   578 I ActivityManager: Broadcast completed: result=0
+12-04 19:57:19.483     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5295 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:19.386  2866  2866 I Autoclicker: turning off
+12-04 19:57:19.387  2866  2866 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@d5aa65
+12-04 19:57:19.387   556  1415 D CoreBackPreview: Window{bb0d1ed u0 io.github.jpvanacor.autoclicker}: Setting back callback null
+12-04 19:57:19.387   427   442 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-04 19:57:19.388   556  1225 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-04 19:57:19.389   556  1415 W InputManager-JNI: Input channel object 'bb0d1ed io.github.jpvanacor.autoclicker (client)' was disposed without first being removed with the input manager!
+12-04 19:57:19.390  2866  2866 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@70d8b70
+12-04 19:57:19.390   556   973 D CoreBackPreview: Window{74f877b u0 io.github.jpvanacor.autoclicker}: Setting back callback null
+12-04 19:57:19.391   556   973 W InputManager-JNI: Input channel object '74f877b io.github.jpvanacor.autoclicker (client)' was disposed without first being removed with the input manager!
+12-04 19:57:19.391  2866  2866 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@d42cc33
+12-04 19:57:19.392   556   973 D CoreBackPreview: Window{6567b14 u0 io.github.jpvanacor.autoclicker}: Setting back callback null
+12-04 19:57:19.392   556  1225 W InputManager-JNI: Input channel object '6567b14 io.github.jpvanacor.autoclicker (client)' was disposed without first being removed with the input manager!
+12-04 19:57:19.394  2866  2866 I Autoclicker: off
+12-04 19:57:19.395  1470  2365 I AiAiEcho: Settings changed for uri: content://settings/secure/enabled_accessibility_services
+12-04 19:57:19.396  1470  1834 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-04 19:57:19.396  1470  1834 I AiAiEcho: EchoTargets: 
+12-04 19:57:19.396  1470  1834 I AiAiEcho: Filtered by AiAi flag check: 
+12-04 19:57:19.396  1470  1834 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.396  1470  1834 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.396  1470  1834 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-04 19:57:19.396  1470  1834 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-04 19:57:19.396  1470  1834 I AiAiEcho: EchoTargets: 
+12-04 19:57:19.396  1470  1834 I AiAiEcho: Filtered by AiAi flag check: 
+12-04 19:57:19.396  1470  1834 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.396  1470  1834 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.396  1470  1834 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-04 19:57:19.397  1470  1834 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-04 19:57:19.397   556  1225 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-04 19:57:19.398  1470  1834 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-04 19:57:19.399   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.399   899   899 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-04 19:57:19.399   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.399   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.399   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.401   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.401   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.401   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.401   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.401   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.401   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.401   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.402   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.404   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.404   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.404   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.404   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:19.407  1470  2365 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-04 19:57:19.407   556   556 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-04 19:57:19.407  1470  1834 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-04 19:57:19.407  1470  1834 I AiAiEcho: EchoTargets: 
+12-04 19:57:19.407  1470  1834 I AiAiEcho: Filtered by AiAi flag check: 
+12-04 19:57:19.407  1470  1834 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.407  1470  1834 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.408  1470  1834 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-04 19:57:19.408  1470  1834 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-04 19:57:19.408  1470  1834 I AiAiEcho: EchoTargets: 
+12-04 19:57:19.408  1470  1834 I AiAiEcho: Filtered by AiAi flag check: 
+12-04 19:57:19.408  1470  1834 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.408  1470  1834 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-04 19:57:19.408  1470  1834 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-04 19:57:19.408  1470  1834 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-04 19:57:19.408  1519  1885 I A       : NGA enabled in interactor.
+12-04 19:57:19.408  1519  1885 I A       : (REDACTED) Nga state changed to %s
+12-04 19:57:19.408  1519  1885 I A       : (REDACTED) isTngActive=%s
+12-04 19:57:19.409   899   899 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-04 19:57:19.410  1470  1834 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-04 19:57:19.520     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5304 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:19.412   902  1178 D AccessibilitySourceService: enabled a11y services count 0
+12-04 19:57:19.412   902  1178 D AccessibilitySourceService: a11y source sending 0 issue to sc
+12-04 19:57:19.413   556  1791 D CompatChangeReporter: Compat change id reported: 161145287; UID 10144; state: ENABLED
+12-04 19:57:19.414   556   975 D SafetySourceDataValidat: No cert check requested for package com.google.android.permissioncontroller
+12-04 19:57:19.457  1486  4008 I A       : Initializing all components
+12-04 19:57:19.458  1486  1883 I A       : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.458  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 I A       : (REDACTED) Setting session to type: %s
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.459  1486  1883 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-04 19:57:19.461  1486  1920 I A       : (REDACTED) on opa visibility changed %s
+12-04 19:57:19.462  1486  1920 I A       : (REDACTED) on opa visibility changed %s
+12-04 19:57:19.463  1486  1920 I NgaEntryPointEventSendr: setupConnection
+12-04 19:57:19.466  1486  1883 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-04 19:57:19.466  1486  1883 I A       : (REDACTED) TNG:MA active state changed to %s
+12-04 19:57:19.468  1486  1883 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-04 19:57:19.469  1486  1883 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-04 19:57:19.469  1486  1883 I A       : Subscribed to apa or classic variant change.
+12-04 19:57:19.470  1486  1920 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-04 19:57:19.470  1486  1920 I NgaEntryPointEventSendr: onServiceConnected
+12-04 19:57:19.470  1519  3426 I A       : Calling beginBinderSession().
+12-04 19:57:19.471  1519  3426 I A       : beginBinderSession(): calling binder
+12-04 19:57:19.475  1486  1920 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-04 19:57:19.477  1486  1920 I A       : (REDACTED) onApaFlowRoutingChanged routing = %s
+12-04 19:57:19.477  1486  1920 I A       : (REDACTED) stopListening(%s, %s)
+12-04 19:57:19.478  1486  1883 I A       : Initialize
+12-04 19:57:19.479  1486  1883 I A       : Subscribing to eligibility updates [IVR-C]
+12-04 19:57:19.480  1486  1883 I A       : Disconnecting from SysUi, flag disabled [IVR-C]
+12-04 19:57:19.480  1486  1883 I A       : Disconnecting from SysUi, eligibilityNotifier absent [IVR-C]
+12-04 19:57:19.480  1486  1883 I A       : Disconnecting from SysUi, VM not enabled [IVR-C]
+12-04 19:57:19.480  1486  1883 I A       : No binding to unbind [IVR-C]
+12-04 19:57:19.480  1486  1883 I A       : Disconnected from SysUi [IVR-C]
+12-04 19:57:19.480  1486  1920 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-04 19:57:19.487   359   415 I netd    : tetherGetStats() -> {[]} <0.30ms>
+12-04 19:57:19.488   556   973 D FileUtils: Rounded bytes from 2593198080 to 4000000000
+12-04 19:57:19.496  1486  1486 D BluetoothAdapter: HEADSET connected
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: Error locating SCO method
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: java.lang.NoSuchMethodException: android.bluetooth.BluetoothHeadset.startScoUsingVirtualVoiceCall [class android.bluetooth.BluetoothDevice]
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at java.lang.Class.getMethod(Class.java:2950)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at java.lang.Class.getMethod(Class.java:2450)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at com.google.android.apps.gsa.speech.audio.a.l.<clinit>(PG:13)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at com.google.android.apps.gsa.speech.audio.a.i.onServiceConnected(PG:1)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.bluetooth.BluetoothAdapter$ProfileConnection.connect(BluetoothAdapter.java:902)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.bluetooth.BluetoothAdapter.lambda$getProfileProxy$0(BluetoothAdapter.java:3553)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.bluetooth.BluetoothAdapter.$r8$lambda$hVDf6ETlKaEPiQ6OcMRJtNWsJSg(Unknown Source:0)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.bluetooth.BluetoothAdapter$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.os.Looper.loop(Looper.java:317)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at java.lang.reflect.Method.invoke(Native Method)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-04 19:57:19.500  1486  1486 E VS.BluetoothShim: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-04 19:57:19.505  1486  2532 V ClearcutMetricXmitter: Transmission is done.
+12-04 19:57:19.506  1519  1884 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1683)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:269)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8591)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at java.io.FileInputStream.<init>(FileInputStream.java:133)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.speech.e.b.a.b(PG:17)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.languagepack.as.<init>(PG:1)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.arq.g(PG:1)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.arq.b(PG:48)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at e.c.d.b(PG:14)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.bh.b(PG:506)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.staticplugins.actions.b.b.a(PG:208)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.tu.a(PG:1)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.tu.b(PG:52)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.search.core.service.f.a.d.a(PG:15)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.gsa.h.a.f.a(PG:9)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.ds.a(PG:3)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.cu.run(PG:21)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.du.run(PG:5)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.k.x.run(PG:3)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.n.c.c.run(PG:50)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.k.e.run(PG:8)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-04 19:57:19.506  1519  1884 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1683)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:194)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:261)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:563)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at java.io.FileInputStream.<init>(FileInputStream.java:133)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.speech.e.b.a.b(PG:17)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.languagepack.as.<init>(PG:1)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.arq.g(PG:1)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.arq.b(PG:48)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at e.c.d.b(PG:14)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.bh.b(PG:506)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.staticplugins.actions.b.b.a(PG:208)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.tu.a(PG:1)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.tu.b(PG:52)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.search.core.service.f.a.d.a(PG:15)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.gsa.h.a.f.a(PG:9)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.ds.a(PG:3)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.cu.run(PG:21)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.du.run(PG:5)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.k.x.run(PG:3)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.common.n.c.c.run(PG:50)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.k.e.run(PG:8)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-04 19:57:19.506  1519  1884 D StrictMode: 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-04 19:57:19.511  1519  1884 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1683)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at libcore.io.BlockGuardOs.read(BlockGuardOs.java:324)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at libcore.io.ForwardingOs.read(ForwardingOs.java:613)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at libcore.io.IoBridge.read(IoBridge.java:604)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at java.io.FileInputStream.read(FileInputStream.java:353)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:291)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:355)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:181)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at java.io.InputStreamReader.read(InputStreamReader.java:177)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at java.io.BufferedReader.fill(BufferedReader.java:172)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at java.io.BufferedReader.readLine(BufferedReader.java:337)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at java.io.BufferedReader.readLine(BufferedReader.java:403)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.speech.e.b.a.b(PG:26)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.languagepack.as.<init>(PG:1)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.arq.g(PG:1)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.arq.b(PG:48)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at e.c.d.b(PG:14)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.bh.b(PG:506)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.staticplugins.actions.b.b.a(PG:208)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.tu.a(PG:1)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.binaries.velvet.app.tu.b(PG:52)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.apps.gsa.search.core.service.f.a.d.a(PG:15)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.libraries.gsa.h.a.f.a(PG:9)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.ds.a(PG:3)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.cu.run(PG:21)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.common.util.concurrent.du.run(PG:5)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.libraries.k.x.run(PG:3)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.common.n.c.c.run(PG:50)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.libraries.k.e.run(PG:8)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-04 19:57:19.511  1519  1884 D StrictMode: 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-04 19:57:19.512   556   973 D FileUtils: Rounded bytes from 2593198080 to 4000000000
+12-04 19:57:19.519  1379  3737 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=null serviceId=36
+12-04 19:57:19.519  1519  1519 W A       : (REDACTED) Queue length for executor %s is now %d. Perhaps some tasks are too long, or the pool is too small.
+12-04 19:57:19.520   556  1791 D CompatChangeReporter: Compat change id reported: 211757425; UID 10144; state: ENABLED
+12-04 19:57:19.520  1486  1883 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s (%s)
+12-04 19:57:19.520  1519  2178 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-04 19:57:19.523  1519  2178 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-04 19:57:19.524  1519  3931 I PBSessionCacheImpl: (REDACTED) Deleted sessionId[%d] from persistence.
+12-04 19:57:19.524   556   975 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-04 19:57:19.524  1519  2178 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-04 19:57:19.525  1519  2178 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-04 19:57:19.525  1519  2178 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-04 19:57:19.526  1519  2178 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-04 19:57:19.528  1519  2178 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-04 19:57:19.532  1379  1379 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-04 19:57:19.533  1519  1532 I earchbox:search: Compiler allocated 4192KB to compile java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.tu.f()
+12-04 19:57:19.533  1379  1379 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-04 19:57:19.535  1519  2178 W SearchServiceCore: Abort, client detached.
+12-04 19:57:19.535  1486  1818 I A       : (REDACTED) %s
+12-04 19:57:19.538  1519  2178 I MicroDetectionState: (REDACTED) #takeChangeMicroDetectorMode [mIsBargeInEnabled: %b, mCurrentDetectionMode: %s]
+12-04 19:57:19.538  1519  2178 I MicroDetectionState: (REDACTED) Should stop hotword detection immediately - %b
+12-04 19:57:19.540  1486  1920 I A       : (REDACTED) setNavBarVisible: %s
+12-04 19:57:19.541  1486  1920 I A       : Successfully initialized all components
+12-04 19:57:19.543  1486  1883 I INV.SystemUI: showGestureNav
+12-04 19:57:19.543  1486  1883 I INV.SystemUI: (REDACTED) setUiHints(hints = %s)
+12-04 19:57:19.548   427   534 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-04 19:57:19.550  1379  2896 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-04 19:57:19.551  1486  1920 I INV.SystemUI: setUiHints: finished successfully
+12-04 19:57:19.554  1379  5312 I Icing   : Usage reports ok 3, Failed Usage reports 0, indexed 0, rejected 0
+12-04 19:57:19.555   899   913 W ndroid.systemui: Missing inline cache for void com.google.android.systemui.assist.uihints.NgaMessageHandler.processBundle(android.os.Bundle, java.lang.Runnable)
+12-04 19:57:19.556   899   913 W ndroid.systemui: Missing inline cache for void com.google.android.systemui.assist.uihints.NgaMessageHandler.processBundle(android.os.Bundle, java.lang.Runnable)
+12-04 19:57:19.559  1379  5312 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-04 19:57:20.315   556   659 D ActivityManager: freezing 3410 com.google.android.gms.ui
+12-04 19:57:20.316   556   659 D ActivityManager: freezing 2276 com.google.android.gms.unstable
+12-04 19:57:20.589   556   824 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:20.589   556   824 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 19:57:20.591  3698  3819 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[f5280841-11fb]>Handler" thread_id=57 ]
+12-04 19:57:20.591  3698  3822 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=59 ]
+12-04 19:57:20.592  1176  1191 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-04 19:57:20.592  1176  1191 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-04 19:57:20.593  3698  3819 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=57 ]
+12-04 19:57:21.020   556   973 W InputManager-JNI: Input channel object 'b9b2679 Toast (client)' was disposed without first being removed with the input manager!
+12-04 19:57:21.022   556   973 W NotificationService: Toast already killed. pkg=io.github.jpvanacor.autoclicker token=android.os.BinderProxy@b97f8c6
+12-04 19:57:21.554     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5320 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:21.569     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5323 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:21.469   556   973 W ActivityTaskManager: callingPackage for (uid=2000, pid=5328) has no WPC
+12-04 19:57:21.470   556   973 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-04 19:57:21.470   556   973 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-04 19:57:21.470   556   973 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-04 19:57:21.470   556   973 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@fad2d2d, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-04 19:57:21.470   556   973 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-04 19:57:21.470   556   973 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-04 19:57:21.472   899  2650 D KeyguardService: setOccluded(false)
+12-04 19:57:21.472   899  2650 D KeyguardViewMediator: setOccluded(false)
+12-04 19:57:21.472   899   899 D KeyguardViewMediator: handleSetOccluded(false)
+12-04 19:57:21.472   899   899 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+12-04 19:57:21.473   556   973 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.jpvanacor.autoclicker/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-04 19:57:21.473   899   942 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{io.github.jpvanacor.autoclicker/io.github.jpvanacor.autoclicker.TestPadActivity}
+12-04 19:57:22.426   368  5214 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 382976
+12-04 19:57:23.045  5336  5336 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-04 19:57:23.045  5336  5336 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-04 19:57:23.058   149   149 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-04 19:57:23.058  5336  5337 I Gralloc4: mapper 4.x is not supported
+12-04 19:57:23.169     0     0 I servicemanager: Caller(pid=5336,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.

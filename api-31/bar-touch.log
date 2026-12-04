@@ -1,0 +1,53 @@
+--------- beginning of main
+I/Autoclicker( 3077): start app=io.github.jpvanacor.autoclicker targets=1
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=1 x=540.0 y=1200.0 held=30 t=128491
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=2 x=540.0 y=1200.0 held=30 t=128562
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=3 x=540.0 y=1200.0 held=30 t=128632
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=4 x=540.0 y=1200.0 held=30 t=128702
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=5 x=540.0 y=1200.0 held=30 t=128787
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=6 x=540.0 y=1200.0 held=30 t=128863
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=7 x=540.0 y=1200.0 held=30 t=128930
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=8 x=540.0 y=1200.0 held=30 t=128996
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=9 x=540.0 y=1200.0 held=30 t=129063
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=10 x=540.0 y=1200.0 held=30 t=129152
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=11 x=540.0 y=1200.0 held=30 t=129229
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=12 x=540.0 y=1200.0 held=30 t=129300
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=13 x=540.0 y=1200.0 held=30 t=129364
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=14 x=540.0 y=1200.0 held=30 t=129460
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=15 x=540.0 y=1200.0 held=30 t=129531
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=16 x=540.0 y=1200.0 held=30 t=129596
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=17 x=540.0 y=1200.0 held=30 t=129674
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=18 x=540.0 y=1200.0 held=30 t=129745
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=19 x=540.0 y=1200.0 held=30 t=129817
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=20 x=540.0 y=1200.0 held=30 t=129896
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=21 x=540.0 y=1200.0 held=30 t=129963
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=22 x=540.0 y=1200.0 held=30 t=130047
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=23 x=540.0 y=1200.0 held=30 t=130143
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=24 x=540.0 y=1200.0 held=30 t=130213
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=30
+I/TestPad ( 3077): touch n=25 x=540.0 y=1200.0 held=30 t=130279
+I/Autoclicker( 3077): stop reason=Stopped taps=24

@@ -1,0 +1,64 @@
+--------- beginning of main
+I/Autoclicker( 2866): start app=io.github.jpvanacor.autoclicker targets=1
+I/Autoclicker( 2866): hook start done
+I/Autoclicker( 2866): tap i=0 x=545.8 y=1205.1 press=44
+I/TestPad ( 2866): touch n=1 x=546.0 y=1205.0 held=44 t=85213
+I/Autoclicker( 2866): tap i=0 x=546.4 y=1192.2 press=57
+I/TestPad ( 2866): touch n=2 x=546.0 y=1192.0 held=57 t=85341
+I/Autoclicker( 2866): tap i=0 x=534.3 y=1209.3 press=48
+I/TestPad ( 2866): touch n=3 x=534.0 y=1209.0 held=48 t=85475
+I/Autoclicker( 2866): tap i=0 x=538.2 y=1187.3 press=50
+I/TestPad ( 2866): touch n=4 x=538.0 y=1187.0 held=50 t=85618
+I/Autoclicker( 2866): tap i=0 x=542.6 y=1200.7 press=58
+I/TestPad ( 2866): touch n=5 x=543.0 y=1201.0 held=58 t=85731
+I/Autoclicker( 2866): tap i=0 x=546.1 y=1198.8 press=58
+I/TestPad ( 2866): touch n=6 x=546.0 y=1199.0 held=58 t=85885
+I/Autoclicker( 2866): tap i=0 x=537.6 y=1187.1 press=41
+I/TestPad ( 2866): touch n=7 x=538.0 y=1187.0 held=41 t=86025
+I/Autoclicker( 2866): tap i=0 x=547.6 y=1197.6 press=59
+I/TestPad ( 2866): touch n=8 x=548.0 y=1198.0 held=59 t=86135
+I/Autoclicker( 2866): tap i=0 x=543.4 y=1204.2 press=48
+I/TestPad ( 2866): touch n=9 x=543.0 y=1204.0 held=48 t=86279
+I/Autoclicker( 2866): tap i=0 x=533.5 y=1200.9 press=53
+I/TestPad ( 2866): touch n=10 x=534.0 y=1201.0 held=53 t=86391
+I/Autoclicker( 2866): tap i=0 x=532.4 y=1213.5 press=51
+I/TestPad ( 2866): touch n=11 x=532.0 y=1213.0 held=51 t=86538
+I/Autoclicker( 2866): tap i=0 x=555.6 y=1200.4 press=54
+I/TestPad ( 2866): touch n=12 x=556.0 y=1200.0 held=54 t=86683
+I/Autoclicker( 2866): tap i=0 x=547.5 y=1213.3 press=57
+I/TestPad ( 2866): touch n=13 x=548.0 y=1213.0 held=57 t=86891
+I/Autoclicker( 2866): tap i=0 x=550.1 y=1192.4 press=55
+I/TestPad ( 2866): touch n=14 x=550.0 y=1192.0 held=55 t=87056
+I/Autoclicker( 2866): tap i=0 x=539.2 y=1186.6 press=45
+I/TestPad ( 2866): touch n=15 x=539.0 y=1187.0 held=45 t=87219
+I/Autoclicker( 2866): tap i=0 x=526.6 y=1199.5 press=48
+I/TestPad ( 2866): touch n=16 x=527.0 y=1200.0 held=48 t=87396
+I/Autoclicker( 2866): tap i=0 x=546.2 y=1195.7 press=51
+I/TestPad ( 2866): touch n=17 x=546.0 y=1196.0 held=51 t=87534
+I/Autoclicker( 2866): tap i=0 x=551.2 y=1209.5 press=60
+I/TestPad ( 2866): touch n=18 x=551.0 y=1210.0 held=60 t=87639
+I/Autoclicker( 2866): tap i=0 x=535.8 y=1185.6 press=41
+I/TestPad ( 2866): touch n=19 x=536.0 y=1186.0 held=41 t=87787
+I/Autoclicker( 2866): tap i=0 x=548.8 y=1203.9 press=50
+I/TestPad ( 2866): touch n=20 x=549.0 y=1204.0 held=50 t=87929
+I/Autoclicker( 2866): tap i=0 x=528.4 y=1190.5 press=55
+I/TestPad ( 2866): touch n=21 x=528.0 y=1190.0 held=55 t=88050
+I/Autoclicker( 2866): tap i=0 x=535.7 y=1194.5 press=48
+I/TestPad ( 2866): touch n=22 x=536.0 y=1195.0 held=48 t=88173
+I/Autoclicker( 2866): tap i=0 x=537.6 y=1193.7 press=58
+I/TestPad ( 2866): touch n=23 x=538.0 y=1194.0 held=58 t=88292
+I/Autoclicker( 2866): tap i=0 x=531.3 y=1203.7 press=51
+I/TestPad ( 2866): touch n=24 x=531.0 y=1204.0 held=51 t=88436
+I/Autoclicker( 2866): tap i=0 x=540.6 y=1205.8 press=47
+I/TestPad ( 2866): touch n=25 x=541.0 y=1206.0 held=47 t=88565
+I/Autoclicker( 2866): tap i=0 x=534.7 y=1211.5 press=51
+I/TestPad ( 2866): touch n=26 x=535.0 y=1212.0 held=51 t=88678
+I/Autoclicker( 2866): tap i=0 x=533.6 y=1204.9 press=41
+I/TestPad ( 2866): touch n=27 x=534.0 y=1205.0 held=41 t=88812
+I/Autoclicker( 2866): tap i=0 x=534.5 y=1214.3 press=40
+I/TestPad ( 2866): touch n=28 x=535.0 y=1214.0 held=40 t=88959
+I/Autoclicker( 2866): tap i=0 x=550.1 y=1191.1 press=59
+I/TestPad ( 2866): touch n=29 x=550.0 y=1191.0 held=59 t=89087
+I/Autoclicker( 2866): tap i=0 x=546.5 y=1189.2 press=51
+I/TestPad ( 2866): touch n=30 x=546.0 y=1189.0 held=51 t=89214
+I/Autoclicker( 2866): stop reason=Done: 30 rounds taps=30

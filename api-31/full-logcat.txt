@@ -1,0 +1,102 @@
+--------- beginning of main
+12-04 19:57:01.043  3077  3077 I Autoclicker: panel off
+12-04 19:57:01.062   347   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f6287000 0x3f6452000]
+--------- beginning of kernel
+12-04 19:57:01.215     0     0 I logd    : logdr: UID=2000 GID=2000 PID=6993 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:01.090   347   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f6452000 0x3f661d000]
+12-04 19:57:01.112   347   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f661d000 0x3f67e8000]
+12-04 19:57:01.225   347   354 D goldfish-address-space: claimShared: Ask to claim region [0x3faff8000 0x3fb9dc000]
+12-04 19:57:01.235   173   173 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-04 19:57:01.235  7002  7003 I Gralloc4: mapper 4.x is not supported
+12-04 19:57:01.239  7002  7003 D HostConnection: createUnique: call
+12-04 19:57:01.240  7002  7003 D HostConnection: HostConnection::get() New Host Connection established 0x7435f24a12d0, tid 7003
+12-04 19:57:01.240  7002  7003 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-04 19:57:01.240  7002  7003 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3f3ffe000 size 0x2000
+12-04 19:57:01.247  7002  7003 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-04 19:57:01.364  3077  3077 I Autoclicker: where name=play x=87 y=434
+12-04 19:57:01.364  3077  3077 I Autoclicker: where name=add x=87 y=566
+12-04 19:57:01.364  3077  3077 I Autoclicker: where name=remove x=87 y=698
+12-04 19:57:01.364  3077  3077 I Autoclicker: where name=settings x=87 y=830
+12-04 19:57:01.364  3077  3077 I Autoclicker: where name=power x=87 y=962
+12-04 19:57:01.364  3077  3077 I Autoclicker: where name=panel-close x=891 y=1031
+12-04 19:57:01.364  3077  3077 I Autoclicker: where name=panel-cancel x=333 y=1355
+12-04 19:57:01.365  3077  3077 I Autoclicker: where name=panel-off x=745 y=1355
+12-04 19:57:01.365  3077  3077 I Autoclicker: where name=target0 x=540 y=1200
+12-04 19:57:01.365  3077  3077 I Autoclicker: hook where done
+12-04 19:57:02.040     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7010 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:01.894  3077  3077 I Autoclicker: turning off
+12-04 19:57:01.897   518  1576 W InputManager-JNI: Input channel object '328c539 io.github.jpvanacor.autoclicker (client)' was disposed without first being removed with the input manager!
+12-04 19:57:01.899   518  2929 W InputManager-JNI: Input channel object '22fb94e io.github.jpvanacor.autoclicker (client)' was disposed without first being removed with the input manager!
+12-04 19:57:01.900   518  2929 W InputManager-JNI: Input channel object '50405e2 io.github.jpvanacor.autoclicker (client)' was disposed without first being removed with the input manager!
+12-04 19:57:01.901  3077  3077 I Autoclicker: off
+12-04 19:57:02.079     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7019 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:01.949  1771  1893 I A       : NGA disabled due to not being eligible.
+--------- beginning of system
+12-04 19:57:01.951   518   518 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-04 19:57:02.842   518   518 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@61835df
+12-04 19:57:03.607   518  1576 W InputManager-JNI: Input channel object 'dd409da Toast (client)' was disposed without first being removed with the input manager!
+12-04 19:57:03.608   518  1576 W NotificationService: Toast already killed. pkg=io.github.jpvanacor.autoclicker token=android.os.BinderProxy@21f2854
+12-04 19:57:04.121     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7027 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:04.134     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7030 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-04 19:57:03.985   518  1576 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.jpvanacor.autoclicker/.MainActivity} from uid 2000
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: Could not register for notifications with InnerTube: 
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: tcg: sgv: Precondition check failed.
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at tbw.apply(Unknown Source:4)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at rnl.o(PG:5)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at rnl.b(PG:2)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at tby.d(PG:4)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at xas.c(PG:51)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at xas.j(PG:38)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at xas.d(PG:3)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at xap.run(Unknown Source:2)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at nvu.run(PG:1)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at nvp.run(PG:2)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at nvh.run(PG:3)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:920)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: Caused by: sgv: Precondition check failed.
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at tau.e(PG:5)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at rux.c(PG:18)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at rty.run(PG:17)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at rmq.run(PG:12)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	... 1 more
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: Caused by: byd
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	at rty.run(PG:12)
+12-04 19:57:04.068  6174  6343 W YouTubeMusic: 	... 4 more
+12-04 19:57:04.200   518  1576 I ActivityManager: Killing 5215:com.google.android.apps.docs/u0a111 (adj 975): empty #17
+12-04 19:57:04.206   518  2130 I ActivityManager: Killing 4705:com.google.android.setupwizard/u0a91 (adj 985): empty #17
+12-04 19:57:04.206   518  2130 I ActivityManager: Killing 3463:com.google.android.apps.messaging:rcs/u0a100 (adj 985): empty #18
+12-04 19:57:04.206   518  2130 I ActivityManager: Killing 4102:com.google.android.calendar/u0a118 (adj 995): empty #19
+12-04 19:57:04.206   518  2130 I ActivityManager: Killing 4725:com.google.android.youtube/u0a124 (adj 995): empty #20
+12-04 19:57:04.210   326   326 I Zygote  : Process 5215 exited due to signal 9 (Killed)
+12-04 19:57:04.212   326   326 I Zygote  : Process 4705 exited due to signal 9 (Killed)
+12-04 19:57:04.219   326   326 I Zygote  : Process 3463 exited due to signal 9 (Killed)
+12-04 19:57:04.222   326   326 I Zygote  : Process 4102 exited due to signal 9 (Killed)
+12-04 19:57:04.228   518  1114 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(uid/pid:10124/4725, android.os.BinderProxy@c54a5b5)
+12-04 19:57:04.228   518  1114 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(uid/pid:10124/4725, android.os.BinderProxy@985e44a)
+12-04 19:57:04.228   518  1114 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(uid/pid:10124/4725, android.os.BinderProxy@4ccefbb)
+12-04 19:57:04.228   518  1114 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(uid/pid:10124/4725, android.os.BinderProxy@1ef3cd8)
+12-04 19:57:04.228   518   698 D ConnectivityService: releasing NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ] (release request)
+12-04 19:57:04.228   518   698 D ConnectivityService: releasing NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ] (release request)
+12-04 19:57:04.228   518   698 D ConnectivityService: releasing NetworkRequest [ REQUEST id=116, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ] (release request)
+12-04 19:57:04.228   326   326 I Zygote  : Process 4725 exited due to signal 9 (Killed)
+12-04 19:57:04.243   518   562 I libprocessgroup: Successfully killed process cgroup uid 10111 pid 5215 in 43ms
+12-04 19:57:04.243   518   562 I libprocessgroup: Successfully killed process cgroup uid 10091 pid 4705 in 0ms
+12-04 19:57:04.244   518   562 I libprocessgroup: Successfully killed process cgroup uid 10100 pid 3463 in 0ms
+12-04 19:57:04.244   518   562 I libprocessgroup: Successfully killed process cgroup uid 10118 pid 4102 in 0ms
+12-04 19:57:04.244   518   562 I libprocessgroup: Successfully killed process cgroup uid 10124 pid 4725 in 0ms
+12-04 19:57:05.547   347   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f6287000 0x3f6c6b000]
+12-04 19:57:05.558   173   173 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-04 19:57:05.558  7043  7046 I Gralloc4: mapper 4.x is not supported
+12-04 19:57:05.562  7043  7046 D HostConnection: createUnique: call
+12-04 19:57:05.563  7043  7046 D HostConnection: HostConnection::get() New Host Connection established 0x7abae959dd50, tid 7046
+12-04 19:57:05.563  7043  7046 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-04 19:57:05.563  7043  7046 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3f3ffe000 size 0x2000
+12-04 19:57:05.573  7043  7046 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-04 19:57:05.652   518   622 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-04 19:57:05.842     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7047 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

@@ -1,0 +1,1 @@
+6 touches; farthest 0.0 px from its target; wait after target 1: 1013 to 1021 ms; wait after target 2: 102 to 126 ms; stopped: Done: 3 rounds

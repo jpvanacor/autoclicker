@@ -1,0 +1,24 @@
+--------- beginning of main
+I/Autoclicker( 3077): start app=io.github.jpvanacor.autoclicker targets=1
+I/Autoclicker( 3077): hook start done
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=1 x=540.0 y=1200.0 held=40 t=109496
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=2 x=540.0 y=1200.0 held=40 t=109749
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=3 x=540.0 y=1200.0 held=40 t=109999
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=4 x=540.0 y=1200.0 held=40 t=110250
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=5 x=540.0 y=1200.0 held=40 t=110499
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=6 x=540.0 y=1200.0 held=40 t=110750
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=7 x=540.0 y=1200.0 held=40 t=110999
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=8 x=540.0 y=1200.0 held=40 t=111250
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=9 x=540.0 y=1200.0 held=40 t=111499
+I/Autoclicker( 3077): tap i=0 x=540.0 y=1200.0 press=40
+I/TestPad ( 3077): touch n=10 x=540.0 y=1200.0 held=40 t=111749
+I/Autoclicker( 3077): stop reason=Stopped: another app came to the front taps=10
