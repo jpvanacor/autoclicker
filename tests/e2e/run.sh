@@ -82,6 +82,15 @@ run_until_done() {
 }
 
 adb wait-for-device
+# Right after the emulator says it is up, Android can still be finishing its start (seen on API 35): wait for the
+# home screen first. The service is also switched on again below if it does not come up.
+for i in $(seq 1 90); do
+  if [ "$(sh_ getprop sys.boot_completed)" = "1" ] && adb shell dumpsys window | tr -d '\r' | grep -q -i "mCurrentFocus=.*launcher"; then
+    break
+  fi
+  sleep 1
+done
+sleep 5
 adb logcat -G 8M > /dev/null 2>&1
 clear_log
 sh_ settings put secure anr_show_background 0
@@ -97,9 +106,19 @@ sh_ settings put system accelerometer_rotation 0
 sh_ settings put system user_rotation 0
 
 # Turned on the way the Accessibility switch in Settings does it.
-sh_ settings put secure enabled_accessibility_services "$SVC"
-sh_ settings put secure accessibility_enabled 1
-if wait_log "connected" 30; then
+UP=0
+for attempt in 1 2 3; do
+  sh_ settings put secure enabled_accessibility_services "$SVC"
+  sh_ settings put secure accessibility_enabled 1
+  if wait_log "connected" 20; then
+    UP=1
+    break
+  fi
+  say "(the service did not come up on try $attempt: switching it off and on again)"
+  sh_ settings delete secure enabled_accessibility_services > /dev/null
+  sleep 3
+done
+if [ "$UP" = 1 ]; then
   pass "the service turns on and the bar appears"
 else
   fail "the service did not turn on"
