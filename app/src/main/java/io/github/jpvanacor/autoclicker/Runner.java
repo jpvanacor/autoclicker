@@ -16,6 +16,16 @@ import java.util.Random;
  * One touch at a time: the next is only sent once Android says the last one ended.
  */
 final class Runner {
+    /**
+     * Start lets the targets go see-through (they stop catching touches), but Android takes a moment to apply it.
+     * The first tap waits this long, so it reaches the app and not the target's own circle.
+     */
+    static final long FIRST_TAP_DELAY_MS = 250;
+    /** A tap that a target's circle caught anyway is sent again after this long. */
+    private static final long RETRY_MS = 60;
+    /** About 6 seconds of taps caught by the circles: something is wrong, stop. */
+    private static final int MAX_RETRIES = 100;
+
     private final ClickService service;
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final Random random = new Random();
@@ -27,6 +37,9 @@ final class Runner {
     private long rounds;
     private long taps;
     private long startedAt;
+    /** A target's circle caught the touch just sent: it never reached the app underneath. */
+    private boolean caught;
+    private int retries;
 
     Runner(ClickService service) {
         this.service = service;
@@ -46,6 +59,8 @@ final class Runner {
         index = 0;
         rounds = 0;
         taps = 0;
+        retries = 0;
+        caught = false;
         startedAt = SystemClock.uptimeMillis();
         if (setup.stopMode == Setup.STOP_MINUTES) {
             // Also stops in the middle of a long wait.
@@ -55,7 +70,14 @@ final class Runner {
                 }
             }, setup.stopMinutes * 60_000L);
         }
-        next(gen);
+        handler.postDelayed(() -> next(gen), FIRST_TAP_DELAY_MS);
+    }
+
+    /** A target's circle caught a touch while running: the touch just sent did not reach the app. */
+    void caught() {
+        if (running) {
+            caught = true;
+        }
     }
 
     /** Ends the run. A touch already sent ends by itself (a touch of yours on the screen ends it at once). */
@@ -95,6 +117,7 @@ final class Runner {
         GestureDescription g = new GestureDescription.Builder()
                 .addStroke(new GestureDescription.StrokeDescription(path, 0, press))
                 .build();
+        caught = false;
         boolean sent = service.dispatchGesture(g, new AccessibilityService.GestureResultCallback() {
             @Override
             public void onCompleted(GestureDescription d) {
@@ -117,6 +140,19 @@ final class Runner {
         if (!running || gen != generation) {
             return;
         }
+        if (caught) {
+            // The circle was still catching touches: the same target again, not counted.
+            caught = false;
+            service.tapEnded(at, false, taps);
+            if (++retries > MAX_RETRIES) {
+                stop("Stopped: the taps did not get through the targets");
+                return;
+            }
+            service.log("caught by target " + at + ", again");
+            handler.postDelayed(() -> next(gen), RETRY_MS);
+            return;
+        }
+        retries = 0;
         taps++;
         service.tapEnded(at, completed, taps);
         Setup.Target t = setup.targets.get(at);

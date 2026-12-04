@@ -308,7 +308,15 @@ final class Overlay {
                 service.log("moved target=" + k + " x=" + moved.x + " y=" + moved.y);
             }
         };
-        v.setOnTouchListener(new Drag(ui, () -> openTarget(targetViews.indexOf(v)), mover, () -> running));
+        // While it runs the circle lets touches through. One that it catches anyway (Android had not yet applied
+        // that) never reached the app: the runner sends it again.
+        v.setOnTouchListener(new Drag(ui, () -> openTarget(targetViews.indexOf(v)), mover, () -> {
+            if (!running) {
+                return false;
+            }
+            service.targetCaughtTouch();
+            return true;
+        }));
         v.setRunning(running);
         targetViews.add(v);
         targetLps.add(lp);
@@ -445,6 +453,7 @@ final class Overlay {
         if (running) {
             return;
         }
+        closePanel();
         LinearLayout c = Ui.column(ui, 18);
         c.addView(header("Settings"));
 
@@ -494,6 +503,7 @@ final class Overlay {
         if (running || i < 0 || i >= setup.targets.size()) {
             return;
         }
+        closePanel();
         final Setup.Target t = setup.targets.get(i);
         LinearLayout c = Ui.column(ui, 18);
         c.addView(header("Target " + (i + 1)));
@@ -542,6 +552,7 @@ final class Overlay {
     }
 
     void openTurnOff() {
+        closePanel();
         LinearLayout c = Ui.column(ui, 18);
         c.addView(header("Turn off?"));
         c.addView(Ui.text(ui, "The Accessibility switch goes off, so banking apps work again. To use the "
@@ -561,8 +572,11 @@ final class Overlay {
         openPanel("off", c);
     }
 
+    /** Shows the card. The caller closed the last one before building this one (closing forgets its buttons). */
     private void openPanel(String kind, LinearLayout content) {
-        closePanel();
+        if (panel != null) {
+            removeWindow(panel);
+        }
         final int maxHeight = screen().y - dp(48);
         ScrollView scroll = new ScrollView(ui) {
             @Override

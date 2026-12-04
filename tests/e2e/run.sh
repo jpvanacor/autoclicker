@@ -19,11 +19,33 @@ say() { echo "$*" | tee -a "$SUMMARY"; }
 pass() { say "PASS  $*"; }
 fail() { say "FAIL  $*"; FAILS=$((FAILS + 1)); }
 sh_() { adb shell "$@" | tr -d '\r'; }
-hook() { adb shell am broadcast -n "$PKG/.TestHook" -a "$PKG.TEST" "$@" > /dev/null; sleep 0.5; }
+# adb shell hands one command line to the phone's shell, so each argument is quoted again for it
+# (a target list such as "540,1200,0,-1;720,1200,0,-1" holds a semicolon).
+hook() {
+  local line="am broadcast -n $PKG/.TestHook -a $PKG.TEST" a
+  for a in "$@"; do line="$line '$a'"; done
+  adb shell "$line" > /dev/null
+  sleep 0.5
+}
 logs() { adb logcat -d -v brief -s Autoclicker:I TestPad:I | tr -d '\r'; }
 clear_log() { adb logcat -c; }
-shot() { adb exec-out screencap -p > "$OUT/$1.png"; }
-pad() { sh_ am start -W -n "$PKG/.TestPadActivity" > /dev/null; sleep 1.5; }
+shot() { dismiss_anr; adb exec-out screencap -p > "$OUT/$1.png"; }
+# Emulators on CI are slow, and an app of the emulator (often the launcher) can come up "isn't responding".
+# That dialog would catch taps meant for the test pad.
+dismiss_anr() {
+  local i
+  for i in 1 2 3 4 5; do
+    if adb shell dumpsys window | tr -d '\r' | grep -q -E "Application (Not Responding|Error)"; then
+      say "(closing an \"isn't responding\" dialog of the emulator)"
+      adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS > /dev/null 2>&1
+      adb shell input keyevent KEYCODE_BACK
+      sleep 1.5
+    else
+      return 0
+    fi
+  done
+}
+pad() { dismiss_anr; sh_ am start -W -n "$PKG/.TestPadActivity" > /dev/null; sleep 1.5; dismiss_anr; }
 
 # Waits up to N seconds for a log line with that text.
 wait_log() {
@@ -60,7 +82,9 @@ run_until_done() {
 }
 
 adb wait-for-device
+adb logcat -G 8M > /dev/null 2>&1
 clear_log
+sh_ settings put secure anr_show_background 0
 say "Android $(sh_ getprop ro.build.version.release) (API $(sh_ getprop ro.build.version.sdk)), screen $(sh_ wm size | tail -1 | sed 's/.*: //'), density $(sh_ wm density | tail -1 | sed 's/.*: //')"
 if ! adb install -r "$APK" > "$OUT/install.txt" 2>&1; then
   fail "install"

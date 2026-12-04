@@ -34,10 +34,19 @@ def main():
     with open(a.log, encoding="utf-8", errors="replace") as f:
         text = f.read()
     touches = [tuple(float(v) for v in m.groups()) for m in TOUCH.finditer(text)]  # n, x, y, held, t
-    taps = [tuple(float(v) for v in m.groups()) for m in TAP.finditer(text)]  # i, x, y, press
+    taps = []  # i, x, y, press: the taps the service sent, without those a target's circle caught
+    for line in text.splitlines():
+        m = TAP.search(line)
+        if m:
+            taps.append(tuple(float(v) for v in m.groups()))
+        elif "caught by target" in line and taps:
+            taps.pop()
     stops = [m.group(1).strip() for m in STOP.finditer(text)]
+    caught = text.count("caught by target")
     fails = []
     notes = [f"{len(touches)} touches"]
+    if caught:
+        notes.append(f"{caught} caught by a circle and sent again")
 
     if a.touches is not None and len(touches) != a.touches:
         fails.append(f"{len(touches)} touches on the pad, expected {a.touches}")

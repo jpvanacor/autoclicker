@@ -185,6 +185,13 @@ public final class ClickService extends AccessibilityService {
         Store.save(this, setup);
     }
 
+    /** A target's circle caught a touch during a run. */
+    void targetCaughtTouch() {
+        if (runner != null) {
+            runner.caught();
+        }
+    }
+
     void log(String s) {
         Log.i(TAG, s);
     }
