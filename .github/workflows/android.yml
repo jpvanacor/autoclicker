@@ -1,0 +1,149 @@
+name: Android app
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "gradle/**"
+      - "build.gradle"
+      - "settings.gradle"
+      - "gradle.properties"
+      - "tests/**"
+      - ".github/workflows/android.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-app
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Unit tests
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon testDebugUnitTest
+
+      - name: Build the APKs
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          VERSION_NAME: 1.${{ github.run_number }}
+        run: ./gradlew --no-daemon assembleDebug assembleRelease
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apks
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            app/build/outputs/apk/release/app-release.apk
+
+  # The debug APK on real Android (emulators): taps land on the targets, in order, hold and wait as set, and stop when
+  # they should; real touches work the bar. The release is published only if this passes.
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [31, 35]
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: apks
+          path: apks
+
+      - name: Let the emulator use KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Taps, holds and stops on Android API ${{ matrix.api }}
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash tests/e2e/run.sh apks/debug/app-debug.apk e2e/api-${{ matrix.api }}
+
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f e2e/api-${{ matrix.api }}/summary.txt ]; then
+            { echo '### Emulator, API ${{ matrix.api }}'; echo '```'; cat e2e/api-${{ matrix.api }}/summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            grep '^FAIL' e2e/api-${{ matrix.api }}/summary.txt | sed 's/^/::error::/' || true
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e2e-api-${{ matrix.api }}
+          path: e2e
+
+  # The emulator logs and screenshots, kept on the emulator-test branch so they can be read without signing in.
+  results:
+    needs: emulator
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: e2e-api-*
+          path: results
+          merge-multiple: true
+
+      - name: Keep the emulator results on the emulator-test branch
+        run: |
+          mkdir -p results
+          cd results
+          echo "Run ${{ github.run_number }}, commit ${{ github.sha }}, emulator job: ${{ needs.emulator.result }}" > RUN.txt
+          git init -q -b emulator-test
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Emulator test, run ${{ github.run_number }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:emulator-test
+
+  publish:
+    needs: [build, emulator]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: apks
+          path: apks
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          V: 1.${{ github.run_number }}
+        run: |
+          cp apks/release/app-release.apk autoclicker.apk
+          # A published file is never swapped for another: someone may be downloading it. New build, new version.
+          if gh release view "v$V" --json assets --jq '.assets[].name' 2> /dev/null | grep -qx "autoclicker.apk"; then
+            echo "::warning::Version $V is already published and was left as it is."
+          elif gh release view "v$V" > /dev/null 2>&1; then
+            gh release upload "v$V" autoclicker.apk
+          else
+            gh release create "v$V" autoclicker.apk --target "${{ github.sha }}" --title "Autoclicker $V" --notes "Android app. On your phone, download autoclicker.apk and open it to install or update." --latest
+          fi

@@ -1,0 +1,63 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'io.github.jpvanacor.autoclicker'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'io.github.jpvanacor.autoclicker'
+        minSdk = 26
+        targetSdk = 36
+        versionCode = Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionName = System.getenv('VERSION_NAME') ?: '1.0'
+    }
+
+    signingConfigs {
+        release {
+            // Personal sideloaded app: the key lives in the repository so every build can update the last one.
+            storeFile file('autoclicker-release.p12')
+            storeType 'pkcs12'
+            storePassword 'autoclicker-release'
+            keyAlias 'autoclicker'
+            keyPassword 'autoclicker-release'
+            enableV1Signing true
+            enableV2Signing true
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+
+    testOptions {
+        unitTests.all {
+            // One line per test class in the build's output, so the log shows what ran.
+            afterSuite { desc, result ->
+                if (desc.className != null) {
+                    println "  ${desc.className.tokenize('.').last()}: ${result.testCount} tests, ${result.failedTestCount} failed"
+                } else if (desc.parent == null) {
+                    println "Unit tests: ${result.testCount} run, ${result.failedTestCount} failed, ${result.skippedTestCount} skipped"
+                }
+            }
+        }
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}

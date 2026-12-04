@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Autoclicker</string>
+    <string name="service_summary">Taps the targets you place on the screen.</string>
+    <string name="service_description">Autoclicker taps the screen for you, on the targets you place, round after round until you stop it. It does not read what is on the screen. Turn it off when you finish: banking apps may block you while it is on.</string>
+</resources>

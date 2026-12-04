@@ -1,0 +1,13 @@
+<!-- Three sliders: the settings. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,6.25 H20 V7.75 H4 Z M4,11.25 H20 V12.75 H4 Z M4,16.25 H20 V17.75 H4 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6.5,7 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0 Z M12.5,12 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0 Z M7.5,17 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0 Z" />
+</vector>
