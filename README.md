@@ -2,7 +2,7 @@
 
 Taps the screen of your Android phone for you: one spot over and over, or several spots in order, with quick taps or holds. Free, no account, no internet permission: nothing leaves the phone.
 
-It works through **Accessibility**, the only way Android lets an app tap on other apps without root. While it is on, banking apps such as Nubank may block you, so turn it off when you finish: the power button on the floating bar does that.
+It works through **Accessibility**: without root, that is how an app can tap on other apps (the other way, ADB from developer options, has to be set up again after each restart). While it is on, banking apps such as Nubank may block you, so turn it off when you finish: the power button on the floating bar does that.
 
 ## Install
 
